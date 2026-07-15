@@ -1,0 +1,100 @@
+uv.lock
+  s_915c8bdb1a7cad::t_e219a96aba4051 1-2564
+README.md
+  s_915c8bdb1a7cad::t_57de7a55217bc9 1-17,19-29,31-41,43,45-47,49-52,54-55
+  s_078c71f42cf7f1::t_f8b20f13103965 18,30
+  s_9f37df3f9b4817::t_1d14e4c861558f 42,44,48,53
+notebooks/02_deep_agent_sandbox.ipynb
+  s_915c8bdb1a7cad::t_28a0539c5bff39 268
+  s_915c8bdb1a7cad::t_d64f38417f892d 280-282
+  s_915c8bdb1a7cad::t_643c24e763d227 51,82,125-127,154,189,209,228,250,287
+  s_915c8bdb1a7cad::t_7b0c69e91bf8a4 50
+  s_915c8bdb1a7cad::t_49623926f6503e 224-227
+  s_915c8bdb1a7cad::t_8447ff65db85b6 1-49,52-81,83-124,128-153,155-188,190-208,210-223,229-249,251-267,269-279,283-286
+.env.example
+  s_915c8bdb1a7cad::t_41cda03c73c252 1-10
+notebooks/01_sandbox_basics.ipynb
+  s_915c8bdb1a7cad::t_271c6837fdb78f 34
+  s_915c8bdb1a7cad::t_cec15b5aaa4342 197
+  s_915c8bdb1a7cad::t_efe008eb2d531a 99-103
+  s_915c8bdb1a7cad::t_9f1377a79ee547 49,85,144,147,154,182,205,238
+  s_9f37df3f9b4817::t_b237c473c4571c 78,219,224-229,231-233
+  s_915c8bdb1a7cad::t_0846703e16d54e 1-33,35-48,50-60,62-67,69-77,79-84,86-94,96-98,104-109,111-119,121-126,128-143,145-146,148-149,151-153,155-170,172-176,178-181,183-196,198-204,206-218,220-223,230,234-237
+  s_915c8bdb1a7cad::t_21885efd2d3966 110
+  s_9f37df3f9b4817::t_b80b11684ef442 177
+  s_915c8bdb1a7cad::t_edd019a827a2bd 68
+  s_9f37df3f9b4817::t_949fe40e8d862f 61,95,120,150
+  s_915c8bdb1a7cad::t_b8abae249c27a0 127
+  s_915c8bdb1a7cad::t_c66ed244ac6415 171
+pyproject.toml
+  s_915c8bdb1a7cad::t_d13d517aeab4cd 1-3,5-16
+  s_915c8bdb1a7cad::t_a112ed17c8964e 4
+notebooks/03_snapshot_deep_agent.ipynb
+  s_9f37df3f9b4817::t_45ef27bd834518 20
+  s_9f37df3f9b4817::t_455f12844c9a9c 282
+  s_9f37df3f9b4817::t_f58b3ce90d85f4 284
+  s_9f37df3f9b4817::t_a54465ea4e5d84 339
+  s_9f37df3f9b4817::t_5be62293bfa52a 327-329
+  s_9f37df3f9b4817::t_7dfcf33dd224d3 71
+  s_9f37df3f9b4817::t_72436622da5bd1 69-70,84,92-99,112,121,125,193,208,222,224,229,244-245,251
+  s_9f37df3f9b4817::t_913764a157e360 79
+  s_9f37df3f9b4817::t_d6d97297acbf2d 216
+  s_9f37df3f9b4817::t_17af51160ea02d 1-6,8-10,12-19,21-68,72-75,78,80-83,85-91,100-111,113-120,122-124,126-139,142,144-167,169-174,177,179-192,194-207,209-212,215,217-221,225-228,230-233,236-243,246-250,252-255,257,259-281,283,285-326,330-336,338,340-348,352-356
+  s_9f37df3f9b4817::t_80962a6dbcaeb0 76-77
+  s_9f37df3f9b4817::t_e0d6628639b077 11
+  s_9f37df3f9b4817::t_9f571f6559ee84 7
+  s_9f37df3f9b4817::t_00cb35abad39f4 175-176
+  s_9f37df3f9b4817::t_0a1e3d353150f0 234-235
+  s_9f37df3f9b4817::t_56cc856477cbb0 337
+  s_9f37df3f9b4817::t_99a3d6e3f8407f 349-351
+  s_9f37df3f9b4817::t_ba554ce580828d 178
+  s_9f37df3f9b4817::t_cf30ea5ec7f68f 140-141
+  s_9f37df3f9b4817::t_aa279911f2987a 143
+  s_9f37df3f9b4817::t_c565adf237f512 258
+  s_9f37df3f9b4817::t_ba332a6d240dd1 213-214
+  s_9f37df3f9b4817::t_6483340803d5a4 223
+  s_9f37df3f9b4817::t_991f273f6d601f 256
+  s_9f37df3f9b4817::t_a8d59251bdfd2d 168
+.python-version
+  s_915c8bdb1a7cad::t_d13d517aeab4cd 1
+.gitignore
+  s_915c8bdb1a7cad::t_07c90dd3cfccad 1-2,5,9-28,30
+  s_078c71f42cf7f1::t_60e7b827144f8b 3-4,6-8,29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "10b0c3c542d37417f6a681439f719fc3e9a16c4c",
+  "prompts": {},
+  "humans": {
+    "h_e0649daf4c2899": {
+      "author": "Conrad Corbett <conrad.corbett@langchain.dev>"
+    }
+  },
+  "sessions": {
+    "s_078c71f42cf7f1": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b648c209-9873-44c6-8458-ba1a136a15fb",
+        "model": "default"
+      },
+      "human_author": "Conrad Corbett <conrad.corbett@langchain.dev>"
+    },
+    "s_915c8bdb1a7cad": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1603bd28-f68b-4288-b031-dccb71e31597",
+        "model": "default"
+      },
+      "human_author": "Conrad Corbett <conrad.corbett@langchain.dev>"
+    },
+    "s_9f37df3f9b4817": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "76196ac0-b64e-493e-8901-c5aa27e7b6df",
+        "model": "default"
+      },
+      "human_author": "Conrad Corbett <conrad.corbett@langchain.dev>"
+    }
+  }
+}
